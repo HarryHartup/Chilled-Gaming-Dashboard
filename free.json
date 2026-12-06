@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-06T00:00:00Z",
+  "source": "GamerPower",
+  "items": [
+    {
+      "id": 1,
+      "title": "World of Warships: Starter Pack Ishizuchi",
+      "type": "DLC",
+      "worth": "N/A",
+      "url": "https://store.steampowered.com/app/844890/",
+      "published": "2026-12-03 18:00:00",
+      "end": "2026-12-25 18:00:00"
+    },
+    {
+      "id": 2,
+      "title": "Edge of Memories: Legacy Costume Pack",
+      "type": "DLC",
+      "worth": "N/A",
+      "url": "https://store.steampowered.com/app/3896600/",
+      "published": "2026-12-03 09:00:00",
+      "end": "2026-12-17 09:00:00"
+    }
+  ]
+}

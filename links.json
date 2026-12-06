@@ -1,0 +1,148 @@
+{
+  "categories": [
+    {
+      "name": "Google Drive",
+      "icon": "🗂️",
+      "desc": "Files and folders"
+    },
+    {
+      "name": "Games",
+      "icon": "🎮",
+      "desc": "Servers, mods and trackers"
+    },
+    {
+      "name": "Watching",
+      "icon": "📺",
+      "desc": "Placeholder links"
+    },
+    {
+      "name": "Websites",
+      "icon": "🌐",
+      "desc": "Useful external sites"
+    },
+    {
+      "name": "Other links",
+      "icon": "🔗",
+      "desc": "Everything else"
+    }
+  ],
+  "resources": [
+    {
+      "t": "Chilled Gaming Drive",
+      "c": "Google Drive",
+      "s": "Google Drive · Shared folder",
+      "u": "https://drive.google.com/drive/folders/1nNNscNIfK0nscCxSAJvc7YbxoDVjen1R?usp=sharing"
+    },
+    {
+      "t": "Minecraft Server",
+      "c": "Games",
+      "s": "Aternos · Tap to copy the address",
+      "u": "#",
+      "copy": "jeljar24-zkOY.aternos.me"
+    },
+    {
+      "t": "Main Modpack",
+      "c": "Games",
+      "s": "Repo ID · Tap to copy",
+      "u": "#",
+      "copy": "019692d3-6ac7-1d42-1909-e6b4500e1e7f"
+    },
+    {
+      "t": "Sh*t Show Mod Set",
+      "c": "Games",
+      "s": "Repo ID · Tap to copy",
+      "u": "#",
+      "copy": "0196979f-16e9-7768-c5bc-ca42a079a3a6"
+    },
+    {
+      "t": "Anno 1800 Vessel Tracker",
+      "c": "Games",
+      "s": "Website · harryhartup.github.io",
+      "u": "https://harryhartup.github.io/AnnoVessels/"
+    },
+    {
+      "t": "Modrinth Mods",
+      "c": "Websites",
+      "s": "Modrinth · Discover mods",
+      "u": "https://modrinth.com/discover/mods"
+    },
+    {
+      "t": "Downdetector UK",
+      "c": "Websites",
+      "s": "Check if a site or service is down",
+      "u": "https://downdetector.co.uk/"
+    },
+    {
+      "t": "SteamDB Sales",
+      "c": "Websites",
+      "s": "SteamDB · Current Steam sales",
+      "u": "https://steamdb.info/sales/"
+    },
+    {
+      "t": "SteamDB Free Promotions",
+      "c": "Websites",
+      "s": "SteamDB · Free and upcoming free",
+      "u": "https://steamdb.info/upcoming/free/"
+    },
+    {
+      "t": "Movies & TV 1",
+      "c": "Watching",
+      "s": "(Stream TV & Movies)",
+      "u": "https://www.google.com"
+    },
+    {
+      "t": "Movies & TV 2",
+      "c": "Watching",
+      "s": "(Stream TV & Movies)",
+      "u": "https://www.google.com"
+    },
+    {
+      "t": "Movies & TV 3",
+      "c": "Watching",
+      "s": "(Stream TV & Movies)",
+      "u": "https://www.google.com"
+    },
+    {
+      "t": "Movies & TV 4",
+      "c": "Watching",
+      "s": "(Stream TV & Movies)",
+      "u": "https://www.google.com"
+    },
+    {
+      "t": "Live TV 1",
+      "c": "Watching",
+      "s": "(Stream TV and Live TV)",
+      "u": "https://www.google.com"
+    },
+    {
+      "t": "Live TV 2",
+      "c": "Watching",
+      "s": "(Stream TV and Live TV)",
+      "u": "https://www.google.com"
+    },
+    {
+      "t": "F1 Live",
+      "c": "Watching",
+      "s": "(F1) {UNTESTED}",
+      "u": "https://www.google.com"
+    },
+    {
+      "t": "Anime 1",
+      "c": "Watching",
+      "s": "(Anime)",
+      "u": "https://www.google.com"
+    },
+    {
+      "t": "Anime 2",
+      "c": "Watching",
+      "s": "(Anime) also mirrors",
+      "u": "https://www.google.com"
+    },
+    {
+      "t": "Anime 3",
+      "c": "Watching",
+      "s": "(Anime) also mirrors",
+      "u": "https://www.google.com"
+    }
+  ]
+}
