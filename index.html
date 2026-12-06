@@ -138,8 +138,13 @@ function dump(){return JSON.stringify({categories:cats.map(function(c){return{na
 function save(msg){if(!CFG.o||!CFG.r||!CFG.k){st("Add your username, repo and token first.");return}st("Saving...");
 return gh("GET").catch(function(){return{}}).then(function(f){var b={message:msg,content:btoa(unescape(encodeURIComponent(dump())))};if(f.sha)b.sha=f.sha;return gh("PUT",b)}).then(function(){st("Saved. Live for everyone in about a minute.")}).catch(function(e){st("Error: "+e.message)})}
 function amr(){var c=$("ac").value;$("ac").innerHTML=cats.map(function(x){return'<option>'+esc(x[0])+'</option>'}).join("");if(c)$("ac").value=c;
-$("aml").innerHTML=cats.map(function(c){var n=res.filter(function(r){return r.c==c[0]});return'<div class="am"><b style="margin:0">'+esc(c[1]+" "+c[0])+'</b>'+(n.length?'':'<button class="btn" data-dc="'+esc(c[0])+'">Remove</button>')+'</div>'+n.map(function(r){return'<div class="am"><span>'+esc(r.t)+'</span><button class="btn" data-dr="'+res.indexOf(r)+'">Remove</button></div>'}).join("")}).join("")}
-function fresh(){draw();amr()}
+$("aml").innerHTML=cats.map(function(c){var n=res.filter(function(r){return r.c==c[0]});return'<div class="am"><b style="margin:0">'+esc(c[1]+" "+c[0])+'</b>'+(n.length?'':'<button class="btn" data-dc="'+esc(c[0])+'">Remove</button>')+'</div>'+n.map(row).join("")}).join("")}
+var ed=-1;
+function row(r){var i=res.indexOf(r);if(i!=ed)return'<div class="am"><span data-ed="'+i+'" style="cursor:pointer;flex:1">'+esc(r.t)+'</span><button class="btn" data-ed="'+i+'">Edit</button><button class="btn" data-dr="'+i+'">Remove</button></div>';
+return'<div class="am" style="flex-direction:column;align-items:stretch"><input id="et" value="'+esc(r.t)+'" placeholder="Title"><input id="eu" value="'+esc(r.copy||(r.u=="#"?"":r.u))+'" placeholder="URL (or text to copy)"><input id="es" value="'+esc(r.s||"")+'" placeholder="Note"><select id="ec">'+cats.map(function(c){return'<option'+(c[0]==r.c?' selected':'')+'>'+esc(c[0])+'</option>'}).join("")+'</select><label class="mut"><input type="checkbox" id="ecp"'+(r.copy?' checked':'')+' style="width:auto"> Copy text instead of opening a link</label><div class="arow"><button class="btn" data-es="'+i+'">Save</button><button class="btn" data-ecan="1">Cancel</button></div></div>'}
+function editSave(i){var t=$("et").value.trim(),u=$("eu").value.trim(),cp=$("ecp").checked,r=res[i];if(!t||!u){st("Title and URL are needed.");return}if(!cp&&!/^https?:\/\//i.test(u)){st("Links must start with http:// or https://");return}
+r.t=t;r.c=$("ec").value;r.s=$("es").value.trim();if(cp){r.copy=u;r.u="#"}else{delete r.copy;r.u=u}fresh();save("Edit link: "+t)}
+function fresh(){ed=-1;draw();amr()}
 $("al").onclick=function(e){e.preventDefault();$("ao").value=CFG.o;$("ar").value=CFG.r;$("ak").value=CFG.k;st("");amr();$("adm").hidden=false};
 $("ax").onclick=function(){$("adm").hidden=true};
 ["ao","ar","ak"].forEach(function(i){$(i).onchange=function(){CFG={o:$("ao").value.trim(),r:$("ar").value.trim(),k:$("ak").value.trim()};ls("cg_o",CFG.o);ls("cg_r",CFG.r);ls("cg_k",CFG.k)}});
@@ -147,7 +152,7 @@ $("aadd").onclick=function(){var t=$("at").value.trim(),u=$("au").value.trim(),c
 if(!cp&&!/^https?:\/\//i.test(u)){st("Links must start with http:// or https://");return}
 var x={t:t,c:$("ac").value,s:$("as").value.trim()||(cp?"Tap to copy":""),u:cp?"#":u,n:0};if(cp)x.copy=u;res.unshift(x);["at","au","as"].forEach(function(i){$(i).value=""});fresh();save("Add link: "+t)};
 $("acat").onclick=function(){var n=$("an").value.trim();if(!n||cats.some(function(c){return c[0]==n})){st("Pick a new category name.");return}cats.push([n,$("ae").value.trim()||"\u2728",""]);$("an").value="";$("ae").value="";fresh();save("Add category: "+n)};
-$("aml").onclick=function(e){var a=e.target.dataset;if(a.dr!==undefined){var r=res.splice(+a.dr,1)[0];fresh();save("Remove link: "+r.t)}else if(a.dc){cats=cats.filter(function(c){return c[0]!=a.dc});fresh();save("Remove category: "+a.dc)}};
+$("aml").onclick=function(e){var a=e.target.dataset;if(a.ed!==undefined){ed=+a.ed;amr()}else if(a.ecan){ed=-1;amr()}else if(a.es!==undefined){editSave(+a.es)}else if(a.dr!==undefined){var r=res.splice(+a.dr,1)[0];fresh();save("Remove link: "+r.t)}else if(a.dc){cats=cats.filter(function(c){return c[0]!=a.dc});fresh();save("Remove category: "+a.dc)}};
 load();
 tick();free();setInterval(tick,1000);setInterval(free,600000);
 document.addEventListener("keydown",function(e){if(e.key=="/"&&document.activeElement!=$("q")){e.preventDefault();$("q").focus()}});
