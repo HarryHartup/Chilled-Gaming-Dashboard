@@ -28,6 +28,12 @@
   ],
   "resources": [
     {
+      "t": "Discord Text Formatter",
+      "c": "Websites",
+      "s": "",
+      "u": "https://www.vibebot.gg/tools/text-formatter"
+    },
+    {
       "t": "Chilled Gaming Drive",
       "c": "Google Drive",
       "s": "Google Drive · Shared folder",
