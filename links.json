@@ -14,17 +14,12 @@
     {
       "name": "Watching",
       "icon": "📺",
-      "desc": "Movies, TV, live streams and anime"
+      "desc": "Movies, TV, Live TV and Anime"
     },
     {
       "name": "Websites",
       "icon": "🌐",
       "desc": "Useful external sites and directories"
-    },
-    {
-      "name": "Downloads",
-      "icon": "📥",
-      "desc": "Torrents and downloads"
     },
     {
       "name": "Other links",
@@ -33,17 +28,11 @@
     },
     {
       "name": "Downloads",
-      "icon": "🔽",
-      "desc": "Torrents and downloads"
+      "icon": "📥",
+      "desc": "Torrent and download sites"
     }
   ],
   "resources": [
-    {
-      "t": "Discord Text Formatter",
-      "c": "Websites",
-      "s": "",
-      "u": "https://www.vibebot.gg/tools/text-formatter"
-    },
     {
       "t": "Chilled Gaming Drive",
       "c": "Google Drive",
@@ -128,19 +117,19 @@
     {
       "t": "1Flex",
       "c": "Watching",
-      "s": "Live TV & Streaming · Lots of pop-ups",
+      "s": "Live TV · Lots of pop-ups",
       "u": "https://www.1flex.nl/"
     },
     {
       "t": "Games Central",
       "c": "Watching",
-      "s": "Live TV & Streaming · Lots of pop-ups",
+      "s": "Live TV · Lots of pop-ups",
       "u": "https://www.gamescentral.top/"
     },
     {
       "t": "F1 Live",
       "c": "Watching",
-      "s": "Formula 1 Live Stream · UNTESTED",
+      "s": "Formula 1 · UNTESTED",
       "u": "https://overtakefans.com/f1-live-stream/"
     },
     {
@@ -152,19 +141,19 @@
     {
       "t": "AnimeKai",
       "c": "Watching",
-      "s": "Anime streaming · Also .fi and .fo mirrors",
+      "s": "Anime streaming · Alternative domains: .fi and .fo",
       "u": "https://animekai.to/"
     },
     {
       "t": "AnimePahe",
       "c": "Watching",
-      "s": "Anime streaming · Also .com and .org mirrors",
+      "s": "Anime streaming · Alternative domains: .com and .org",
       "u": "https://animepahe.si/"
     },
     {
       "t": "1337x",
       "c": "Downloads",
-      "s": "Torrent directory · Downloads",
+      "s": "Torrent directory",
       "u": "https://1337x.to/"
     },
     {
