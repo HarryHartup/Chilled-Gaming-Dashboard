@@ -1,3 +1,4 @@
+
 {
   "categories": [
     {
@@ -13,17 +14,27 @@
     {
       "name": "Watching",
       "icon": "📺",
-      "desc": "Placeholder links"
+      "desc": "Movies, TV, live streams and anime"
     },
     {
       "name": "Websites",
       "icon": "🌐",
-      "desc": "Useful external sites"
+      "desc": "Useful external sites and directories"
+    },
+    {
+      "name": "Downloads",
+      "icon": "📥",
+      "desc": "Torrents and downloads"
     },
     {
       "name": "Other links",
       "icon": "🔗",
       "desc": "Everything else"
+    },
+    {
+      "name": "Downloads",
+      "icon": "🔽",
+      "desc": "Torrents and downloads"
     }
   ],
   "resources": [
@@ -91,64 +102,94 @@
       "u": "https://steamdb.info/upcoming/free/"
     },
     {
-      "t": "Movies & TV 1",
+      "t": "Cineby",
       "c": "Watching",
-      "s": "(Stream TV & Movies)",
-      "u": "https://www.google.com"
+      "s": "Stream TV & Movies · Very few pop-ups · Tip: Press Browse and switch off Ads Status",
+      "u": "https://www.cineby.app/"
     },
     {
-      "t": "Movies & TV 2",
+      "t": "123Movies",
       "c": "Watching",
-      "s": "(Stream TV & Movies)",
-      "u": "https://www.google.com"
+      "s": "Stream TV & Movies",
+      "u": "https://ww8.123moviesfree.net/"
     },
     {
-      "t": "Movies & TV 3",
+      "t": "Lekuluent",
       "c": "Watching",
-      "s": "(Stream TV & Movies)",
-      "u": "https://www.google.com"
+      "s": "Stream TV & Movies",
+      "u": "https://lekuluent.et/"
     },
     {
-      "t": "Movies & TV 4",
+      "t": "UFlix",
       "c": "Watching",
-      "s": "(Stream TV & Movies)",
-      "u": "https://www.google.com"
+      "s": "Stream TV & Movies",
+      "u": "https://uflix.to/"
     },
     {
-      "t": "Live TV 1",
+      "t": "1Flex",
       "c": "Watching",
-      "s": "(Stream TV and Live TV)",
-      "u": "https://www.google.com"
+      "s": "Live TV & Streaming · Lots of pop-ups",
+      "u": "https://www.1flex.nl/"
     },
     {
-      "t": "Live TV 2",
+      "t": "Games Central",
       "c": "Watching",
-      "s": "(Stream TV and Live TV)",
-      "u": "https://www.google.com"
+      "s": "Live TV & Streaming · Lots of pop-ups",
+      "u": "https://www.gamescentral.top/"
     },
     {
       "t": "F1 Live",
       "c": "Watching",
-      "s": "(F1) {UNTESTED}",
-      "u": "https://www.google.com"
+      "s": "Formula 1 Live Stream · UNTESTED",
+      "u": "https://overtakefans.com/f1-live-stream/"
     },
     {
-      "t": "Anime 1",
+      "t": "AnimeTsu",
       "c": "Watching",
-      "s": "(Anime)",
-      "u": "https://www.google.com"
+      "s": "Anime streaming",
+      "u": "https://animetsu.live/"
     },
     {
-      "t": "Anime 2",
+      "t": "AnimeKai",
       "c": "Watching",
-      "s": "(Anime) also mirrors",
-      "u": "https://www.google.com"
+      "s": "Anime streaming · Also .fi and .fo mirrors",
+      "u": "https://animekai.to/"
     },
     {
-      "t": "Anime 3",
+      "t": "AnimePahe",
       "c": "Watching",
-      "s": "(Anime) also mirrors",
-      "u": "https://www.google.com"
+      "s": "Anime streaming · Also .com and .org mirrors",
+      "u": "https://animepahe.si/"
+    },
+    {
+      "t": "1337x",
+      "c": "Downloads",
+      "s": "Torrent directory · Downloads",
+      "u": "https://1337x.to/"
+    },
+    {
+      "t": "FMHY",
+      "c": "Websites",
+      "s": "Directory to practically everything · More sites and content",
+      "u": "https://fmhy.net/"
+    },
+    {
+      "t": "Creative Conor",
+      "c": "Websites",
+      "s": "Games and Software",
+      "u": "https://creativeconor.com/"
+    },
+    {
+      "t": "NoSignups",
+      "c": "Websites",
+      "s": "As much as possible without signing up",
+      "u": "https://nosignups.net/"
+    },
+    {
+      "t": "TBCPL",
+      "c": "Websites",
+      "s": "Directory of free viewing",
+      "u": "https://tbcpl.lol/"
     }
   ]
 }
